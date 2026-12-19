@@ -3,13 +3,35 @@
 
 ![Huzaifa Imran — hello, I'm Huzaifa Imran](assets/hero.svg?v=2)
 
+**Web developer + prompt engineer** — WordPress, Shopify, Next.js, React.
+I build websites with AI, then review them like an art director.
+BSCS student @ CUVAS, Bahawalpur, Pakistan.
+
+[LinkedIn](https://www.linkedin.com/in/huzaifa-imran-web/) ·
+[Instagram](https://www.instagram.com/huzisial) ·
+[TikTok](https://www.tiktok.com/@huzisial4) ·
+[Email](mailto:huzaifasyail219@protonmail.com)
+
 ## Selected builds
 
 | Project | What it is | Links |
 |---|---|---|
-| **HookFrame Studio** | AI ad agency — CGI, UGC and poster ads. Live site is dark React + Tailwind, 6 portfolio videos on Supabase, 4 posters wired. Repo created 8 Nov 2026. | [Live site](https://hookframe-studio.vercel.app/) · [Repo](https://github.com/huzicuvas/hookframe-studio) |
-| **Student Task Manager** | Next.js (App Router) + TypeScript + Tailwind + Supabase CRUD app. Tasks with subject, due date, priority, filters, overdue / due-today highlighting, summary, toasts. Built and deployed 14 Nov 2026. | [Live site](https://student-task-manager-rkmd.vercel.app/) · [Repo](https://github.com/huzicuvas/student-task-manager) |
-| **Focus Planner** | 118-page printable planner for busy minds — "One page. One day.", method "The Focus Loop", teal #2E7D6B, $7.99 listing pack, 5 Etsy mockups built. In progress — B&W print test and shop name still left, no live shop link yet. | — |
+| **HookFrame Studio** | AI ad agency site — CGI, UGC and poster ads. Dark React + Tailwind, portfolio, pricing, chatbot. | [Live](https://hookframe-studio.vercel.app/) · [Repo](https://github.com/huzicuvas/hookframe-studio) |
+| **CUVAS Bus Tracking** | University bus routes, stops and departure times. Next.js + Supabase + Leaflet. Phase 1 complete, driver GPS app planned. | [Repo](https://github.com/huzicuvas/Cuvas-bus-tracking) |
+| **Student Task Manager** | Next.js + TypeScript + Supabase CRUD. Due dates, priorities, filters, overdue highlighting. | [Live](https://student-task-manager-rkmd.vercel.app/) · [Repo](https://github.com/huzicuvas/student-task-manager) |
+| **Khandani Rajdhani Demo** | Concept demo (not a client site) for a Dubai thali restaurant — build-your-thali experience. | [Live demo](https://khandani-rajdhani-demo.vercel.app/) · [Repo](https://github.com/huzicuvas/khandani-rajdhani-demo) |
+
+## Open-source agent skills
+
+Original skills I built and use daily — free, MIT:
+
+| Skill | What it does |
+|---|---|
+| [check-design](https://github.com/huzicuvas/check-design) | Art-director review gate — score /100, WCAG + Core Web Vitals, ship/fix/rebuild |
+| [verify-reel-claims](https://github.com/huzicuvas/verify-reel-claims) | Verify reel/TikTok claims against primary sources, extract exact video items |
+| [app-founder-carousel](https://github.com/huzicuvas/app-founder-carousel) | One product update → swipe carousel that earns saves and signups |
+| [autoblast-trial-reels](https://github.com/huzicuvas/autoblast-trial-reels) | Test reel hooks as Trial Reels, cross-post only winners |
+| [product-poster](https://github.com/huzicuvas/product-poster) | One product photo in, one premium poster ad out |
 
 ![What I do — capabilities and life, off the keyboard](assets/about-life.svg?v=2)
 
@@ -19,8 +41,5 @@
 
 ![Connect — find me here](assets/connect.svg?v=2)
 
-**Find me here:** [TikTok — @huzisial14](https://www.tiktok.com/@huzisial4) · [Instagram — @huzisial](https://www.instagram.com/huzisial) · [Facebook — @huzisial](https://www.facebook.com/huzisial) · [Email](mailto:huzaifasyail219@protonmail.com) · [GitHub — huzicuvas](https://github.com/huzicuvas)
-
-> Numbers shown in the images were checked on GitHub on 14 Nov 2026 (8 public repos).
-> No LinkedIn, YouTube or Topmate links are listed — none were supplied, so none were guessed.
-> The links inside the SVG images themselves are not clickable on GitHub — use the links in the table and the line above.
+> Profile checked 19 Dec 2026 — 15 public repos.
+> The links inside the SVG images themselves are not clickable on GitHub — use the links above.
